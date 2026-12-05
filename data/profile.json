@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-04T15:06:42Z",
-  "fetch_started_at": "2026-12-04T15:06:36Z",
+  "fetched_at": "2026-12-05T15:48:27Z",
+  "fetch_started_at": "2026-12-05T15:48:22Z",
   "profile": {
     "login": "a252937166",
     "name": "Mr.ooo",
@@ -164,7 +164,7 @@
   ],
   "activity": {
     "started_at": "2025-11-30T00:00:00Z",
-    "ended_at": "2026-12-04T23:59:59Z",
+    "ended_at": "2026-12-05T23:59:59Z",
     "public_only_verified": true,
     "restricted_contributions": 0,
     "privacy_counts": {
@@ -291,7 +291,7 @@
         "week_start": "2026-11-29",
         "week_end": "2026-12-05",
         "contributions": 3,
-        "days_in_range": 6,
+        "days_in_range": 7,
         "partial": true
       }
     ],
@@ -2039,6 +2039,10 @@
             },
             {
               "date": "2026-12-04",
+              "contributionCount": 0
+            },
+            {
+              "date": "2026-12-05",
               "contributionCount": 0
             }
           ]
