@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-21T15:50:48Z",
-  "fetch_started_at": "2026-12-21T15:50:43Z",
+  "fetched_at": "2026-12-22T14:24:07Z",
+  "fetch_started_at": "2026-12-22T14:24:02Z",
   "profile": {
     "login": "a252937166",
     "name": "Mr.ooo",
     "html_url": "https://github.com/a252937166",
     "avatar_url": "https://avatars.githubusercontent.com/u/16303294?v=4",
-    "public_repos": 116,
+    "public_repos": 117,
     "followers": 68,
     "following": 15,
     "created_at": "2015-12-15T09:47:58Z",
     "updated_at": "2026-12-13T13:57:52Z"
   },
   "metrics": {
-    "public_repositories": 116,
-    "owned_public_nonfork_repositories": 74,
+    "public_repositories": 117,
+    "owned_public_nonfork_repositories": 75,
     "archived_in_scope": 0,
-    "received_stars": 104,
+    "received_stars": 103,
     "received_forks": 69,
     "followers": 68,
-    "public_contributions_last_year": 2143,
-    "language_bytes": 54548928
+    "public_contributions_last_year": 2157,
+    "language_bytes": 55300229
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 22328554,
-      "percent": 40.9331,
+      "bytes": 22355772,
+      "percent": 40.4262,
       "color": "#3572A5"
     },
     {
       "name": "TypeScript",
-      "bytes": 10994977,
-      "percent": 20.1562,
+      "bytes": 11523933,
+      "percent": 20.8389,
       "color": "#3178c6"
     },
     {
       "name": "Java",
       "bytes": 6809981,
-      "percent": 12.4842,
+      "percent": 12.3146,
       "color": "#b07219"
     },
     {
       "name": "JavaScript",
-      "bytes": 4858728,
-      "percent": 8.9071,
+      "bytes": 4863581,
+      "percent": 8.7949,
       "color": "#f1e05a"
     },
     {
       "name": "HTML",
       "bytes": 3877607,
-      "percent": 7.1085,
+      "percent": 7.0119,
       "color": "#e34c26"
     },
     {
       "name": "CSS",
-      "bytes": 2692803,
-      "percent": 4.9365,
+      "bytes": 2781303,
+      "percent": 5.0295,
       "color": "#663399"
     },
     {
       "name": "Solidity",
       "bytes": 1169979,
-      "percent": 2.1448,
+      "percent": 2.1157,
       "color": "#AA6746"
     },
     {
       "name": "Vue",
       "bytes": 1053870,
-      "percent": 1.932,
+      "percent": 1.9057,
       "color": "#41b883"
     },
     {
       "name": "Shell",
-      "bytes": 354631,
-      "percent": 0.6501,
+      "bytes": 359460,
+      "percent": 0.65,
       "color": "#89e051"
     },
     {
       "name": "PLSQL",
       "bytes": 290261,
-      "percent": 0.5321,
+      "percent": 0.5249,
       "color": "#dad8d8"
     },
     {
       "name": "Rust",
-      "bytes": 50468,
-      "percent": 0.0925,
+      "bytes": 147413,
+      "percent": 0.2666,
       "color": "#dea584"
     },
     {
       "name": "PHP",
       "bytes": 16303,
-      "percent": 0.0299,
+      "percent": 0.0295,
       "color": "#4F5D95"
     },
     {
       "name": "COBOL",
       "bytes": 14342,
-      "percent": 0.0263,
+      "percent": 0.0259,
       "color": null
     },
     {
       "name": "PostScript",
       "bytes": 12552,
-      "percent": 0.023,
+      "percent": 0.0227,
       "color": "#da291c"
     },
     {
       "name": "Makefile",
       "bytes": 9870,
-      "percent": 0.0181,
+      "percent": 0.0178,
       "color": "#427819"
     },
     {
       "name": "Go",
       "bytes": 5985,
-      "percent": 0.011,
+      "percent": 0.0108,
       "color": "#00ADD8"
     },
     {
       "name": "Dockerfile",
       "bytes": 2777,
-      "percent": 0.0051,
+      "percent": 0.005,
       "color": "#384d54"
     },
     {
@@ -164,7 +164,7 @@
   ],
   "activity": {
     "started_at": "2025-12-21T00:00:00Z",
-    "ended_at": "2026-12-21T23:59:59Z",
+    "ended_at": "2026-12-22T23:59:59Z",
     "public_only_verified": true,
     "restricted_contributions": 0,
     "privacy_counts": {
@@ -175,11 +175,11 @@
       "private_repositoryContributions": 0
     },
     "contribution_types": {
-      "totalCommitContributions": 2065,
+      "totalCommitContributions": 2078,
       "totalIssueContributions": 17,
       "totalPullRequestContributions": 22,
       "totalPullRequestReviewContributions": 3,
-      "totalRepositoryContributions": 36
+      "totalRepositoryContributions": 37
     },
     "weekly_last_16": [
       {
@@ -283,20 +283,20 @@
       {
         "week_start": "2026-12-13",
         "week_end": "2026-12-19",
-        "contributions": 0,
+        "contributions": 5,
         "days_in_range": 7,
         "partial": false
       },
       {
         "week_start": "2026-12-20",
         "week_end": "2026-12-26",
-        "contributions": 0,
-        "days_in_range": 2,
+        "contributions": 9,
+        "days_in_range": 3,
         "partial": true
       }
     ],
     "calendar": {
-      "totalContributions": 2143,
+      "totalContributions": 2157,
       "weeks": [
         {
           "firstDay": "2025-12-21",
@@ -2010,7 +2010,7 @@
             },
             {
               "date": "2026-12-19",
-              "contributionCount": 0
+              "contributionCount": 5
             }
           ]
         },
@@ -2019,11 +2019,15 @@
           "contributionDays": [
             {
               "date": "2026-12-20",
-              "contributionCount": 0
+              "contributionCount": 5
             },
             {
               "date": "2026-12-21",
-              "contributionCount": 0
+              "contributionCount": 3
+            },
+            {
+              "date": "2026-12-22",
+              "contributionCount": 1
             }
           ]
         }
@@ -3372,7 +3376,7 @@
       "full_name": "a252937166/claude-video-studio",
       "url": "https://github.com/a252937166/claude-video-studio",
       "archived": false,
-      "stars": 17,
+      "stars": 16,
       "forks": 0,
       "language_bytes": 184842,
       "languages": [
@@ -3835,6 +3839,47 @@
       "forks": 0,
       "language_bytes": 0,
       "languages": []
+    },
+    {
+      "name": "dotkeys",
+      "full_name": "a252937166/dotkeys",
+      "url": "https://github.com/a252937166/dotkeys",
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "language_bytes": 751301,
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 528956
+        },
+        {
+          "name": "Rust",
+          "color": "#dea584",
+          "bytes": 96945
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 88500
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 27218
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 4853
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 4829
+        }
+      ]
     }
   ]
 }
