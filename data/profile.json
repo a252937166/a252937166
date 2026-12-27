@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T13:29:12Z",
-  "fetch_started_at": "2026-12-26T13:29:07Z",
+  "fetched_at": "2026-12-27T13:41:41Z",
+  "fetch_started_at": "2026-12-27T13:41:35Z",
   "profile": {
     "login": "a252937166",
     "name": "Mr.ooo",
@@ -164,7 +164,7 @@
   ],
   "activity": {
     "started_at": "2025-12-21T00:00:00Z",
-    "ended_at": "2026-12-26T23:59:59Z",
+    "ended_at": "2026-12-27T23:59:59Z",
     "public_only_verified": true,
     "restricted_contributions": 0,
     "privacy_counts": {
@@ -182,13 +182,6 @@
       "totalRepositoryContributions": 37
     },
     "weekly_last_16": [
-      {
-        "week_start": "2026-09-06",
-        "week_end": "2026-09-12",
-        "contributions": 60,
-        "days_in_range": 7,
-        "partial": false
-      },
       {
         "week_start": "2026-09-13",
         "week_end": "2026-09-19",
@@ -292,45 +285,19 @@
         "week_end": "2026-12-26",
         "contributions": 9,
         "days_in_range": 7,
+        "partial": false
+      },
+      {
+        "week_start": "2026-12-27",
+        "week_end": "2027-01-02",
+        "contributions": 0,
+        "days_in_range": 1,
         "partial": true
       }
     ],
     "calendar": {
       "totalContributions": 2157,
       "weeks": [
-        {
-          "firstDay": "2025-12-21",
-          "contributionDays": [
-            {
-              "date": "2025-12-21",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-22",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-23",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-24",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-25",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-26",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-12-27",
-              "contributionCount": 0
-            }
-          ]
-        },
         {
           "firstDay": "2025-12-28",
           "contributionDays": [
@@ -2043,6 +2010,15 @@
             },
             {
               "date": "2026-12-26",
+              "contributionCount": 0
+            }
+          ]
+        },
+        {
+          "firstDay": "2026-12-27",
+          "contributionDays": [
+            {
+              "date": "2026-12-27",
               "contributionCount": 0
             }
           ]
